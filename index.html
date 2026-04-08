@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Precision Garage</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff;
+}
+
+/* HEADER */
+header {
+    background: #000;
+    color: #fff;
+    text-align: center;
+    padding: 25px;
+}
+
+/* NAV */
+nav {
+    background: #111;
+    padding: 10px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover {
+    color: #ccc;
+}
+
+/* HERO */
+.hero {
+    background: url('https://images.unsplash.com/photo-1487754180451-c456f719a1fc');
+    background-size: cover;
+    color: white;
+    padding: 120px 20px;
+    text-align: center;
+}
+.hero h2 {
+    font-size: 45px;
+}
+
+/* SECCIONES */
+.seccion {
+    padding: 50px;
+    text-align: center;
+}
+
+.servicios {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background: #f4f4f4;
+    padding: 20px;
+    width: 260px;
+    border-radius: 10px;
+}
+
+/* GALERIA */
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+.galeria-grid img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* CONTACTO */
+.contacto {
+    background: #000;
+    color: white;
+    padding: 40px;
+}
+
+/* BOTONES */
+.btn {
+    padding: 12px 25px;
+    background: black;
+    color: white;
+    border: 2px solid white;
+    font-weight: bold;
+    border-radius: 5px;
+    text-decoration: none;
+}
+.btn:hover {
+    background: white;
+    color: black;
+}
+
+/* FOOTER */
+footer {
+    background: #000;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* WHATSAPP */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    font-size: 20px;
+    text-decoration: none;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>PRECISION GARAGE</h1>
+<p>Servicio automotriz profesional en Bogotá</p>
+</header>
+
+<nav>
+<a href="#">Inicio</a>
+<a href="#servicios">Servicios</a>
+<a href="#nosotros">Nosotros</a>
+<a href="#galeria">Galería</a>
+<a href="#contacto">Contacto</a>
+</nav>
+
+<section class="hero">
+<h2>Tu vehículo en manos expertas</h2>
+<p>Taller especializado en vehículos Mercedes-Benz</p>
+<br>
+<a class="btn" href="https://wa.me/573114836911" target="_blank">📲 Agendar por WhatsApp</a>
+</section>
+
+<section id="servicios" class="seccion">
+<h2>SERVICIOS</h2>
+<div class="servicios">
+<div class="card"><h3>Aceite</h3><p>Cambio rápido y seguro</p></div>
+<div class="card"><h3>Diagnóstico</h3><p>Escaneo profesional</p></div>
+<div class="card"><h3>Frenos</h3><p>Máxima seguridad</p></div>
+<div class="card"><h3>Suspensión</h3><p>Confort y estabilidad</p></div>
+<div class="card"><h3>Mantenimiento general</h3><p>Correctivo y preventivo</p></div>
+</div>
+</section>
+
+<section id="nosotros" class="seccion">
+<h2>SOBRE NOSOTROS</h2>
+<div style="display:flex; align-items:center; justify-content:center; gap:30px; flex-wrap:wrap;">
+
+    <img src="imagen_nosotros.jpg" style="width:300px; border-radius:10px;">
+
+ <p style="max-width:400px;">
+En Precision Garage contamos con técnicos especializados y capacitados por DAIMLER COLOMBIA con más de 10 años de experiencia. Nuestro equipo trabaja con herramientas y equipos modernos que garantizan diagnósticos precisos y soluciones eficientes.
+
+Somos un taller especializado en la marca Mercedes-Benz, enfocado en brindar un servicio profesional y de alta calidad para tu vehículo. Nos comprometemos a ofrecer atención confiable, soluciones efectivas y el más alto nivel de servicio para tu vehículo en Bogotá.          </p>
+</section> 
+ <section id="galeria" class="seccion">
+<h2>Nuestro Trabajo</h2>
+<div class="galeria-grid">
+<img src="imagen1.jpg">
+<img src="imagen2.jpg">
+<img src="imagen3.jpg">
+<img src="imagen4.jpg">
+<img src="imagen5.jpg">
+</div>
+</section>
+
+<section id="contacto" class="contacto">
+<h2>📞 Contáctanos</h2>
+
+<p>📱 WhatsApp: 311 483 6911</p>
+<p>📍 Carrera 54 #176-19, Bogotá</p>
+
+
+
+
+
+<p>🕒 Lunes a viernes: 8:00 a.m – 5:30 p.m</p>
+<p> Sábados: 8:00 a.m – 12:00 p.m</p>
+
+<br>
+
+<a class="btn" href="tel:3114836911">📞 Llamar ahora</a>
+
+<br><br>
+
+<p>📸 Instagram: 
+<a href="https://instagram.com/precisiongarage.col" target="_blank" style="color:white;">
+@precisiongarage.col
+</a>
+</p>
+
+<br>
+
+<iframe 
+src="https://www.google.com/maps?q=Carrera+54+%23176-19+Bogota&output=embed" 
+width="100%" height="300" style="border:0;">
+</iframe>
+
+</section>
+
+<footer>
+<p>© 2026 Precision Garage</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/573114836911" target="_blank">💬</a>
+
+</body>
+</html>
